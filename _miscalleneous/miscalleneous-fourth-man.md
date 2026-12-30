@@ -1,0 +1,108 @@
+---
+title: "The Fourth Man: Finding a Name for an Unnamed Partisan"
+collection: miscalleneous
+permalink: /miscalleneous/fourth-man
+date: 2026-12-30
+header:
+  teaser: "fourth-man/karta-four-officers.jpg"
+---
+
+In the Warsaw Rising Museum there is a photograph of four Polish partisans standing in falling snow. The caption names one of them. I wanted to know who the man on the far right was. An AI research tool went through 293 sources and told me he could not be identified with certainty. His name was in an online archive that the tool had already visited.
+
+<figure>
+  <img src="/images/fourth-man/museum-wall.jpg" alt="Museum wall with a portrait of Jan Piwnik above a photograph of four partisans in winter coats">
+  <figcaption>The wall at the Warsaw Rising Museum. The four men are at the bottom left. The portrait above them is their commander, Jan Piwnik "Ponury".</figcaption>
+</figure>
+
+The panel reads:
+
+> 11 November 1943. Silent Unseen Lieutenant Eugeniusz Kaszyński "Nurt" (second from left) with soldiers of the Home Army's Świętokrzyskie Groups.
+
+The Home Army was the Polish underground resistance. The Silent Unseen were its paratroopers, trained in Britain and dropped into occupied Poland. So Kaszyński gets a name, a rank and a nickname, and the three others are "soldiers".
+
+Here is the one I was looking for, with his sheepskin collar and his half smile:
+
+<figure style="max-width: 340px; margin-left: auto; margin-right: auto;">
+  <img src="/images/fourth-man/fourth-man.jpg" alt="Close-up of a man in a peaked cap and a coat with a thick sheepskin collar">
+  <figcaption>The fourth man, as he appears on the museum wall.</figcaption>
+</figure>
+
+## First attempt: 293 sources and the wrong man
+
+I gave my pictures to an AI deep-research tool. Less than ten minutes later I had a long, careful report. It said the man could not be identified with certainty, then offered a best guess: a cadet officer called Stanisław Borkowski, "Tatar".
+
+The guess came from another photograph by the same photographer, showing eight partisans around a campfire. That one has a full caption, and "Tatar" is listed right after Kaszyński.
+
+<figure>
+  <img src="/images/fourth-man/karta-campfire.jpg" alt="Partisans sitting around a campfire in a snowy forest, with horses and carts behind them">
+  <figcaption>The campfire at Szczytniak, autumn 1943. Photo: Feliks Konderko "Jerzy", Cezary Chlebowski collection, <a href="https://foto.karta.org.pl/">Ośrodek KARTA</a>, OK_1124_0001_379.</figcaption>
+</figure>
+
+But where people sit around a fire says nothing about where they stand in another picture. The report had one good caption and stretched it over a photograph it did not belong to.
+
+## Which photograph is this?
+
+"Who is this man?" is a very hard question when all you have is a face. "Which photograph is this?" is much easier, because photographs leave a paper trail. Someone took it, someone kept the negatives, and with some luck an archivist wrote down who is in it.
+
+The museum panel gives the start of that trail in its last lines: the pictures were taken by Second Lieutenant **Feliks Konderko "Jerzy"**.
+
+Konderko was a partisan himself, and he left nearly two thousand negatives. Some of his pictures ended up in the collection of the writer Cezary Chlebowski, now held by Ośrodek KARTA, an archive in Warsaw. KARTA puts its photographs online one by one, with captions.
+
+The AI report had cited KARTA for other pictures. It even suggested checking the Konderko photographs there as a next step. So that was the next step: open the photographer's page and read every caption. There are four pages of them. The first photograph on the first page is this one:
+
+<figure>
+  <img src="/images/fourth-man/karta-four-officers.jpg" alt="The same four partisans in the snow, in the archive's black and white version">
+  <figcaption>From left: Stanisław Pałac "Mariański", Eugeniusz Kaszyński "Nurt", Father Zygmunt Głowacki "Jaskólski", Marian Świderski "Dzik". Photo: Feliks Konderko "Jerzy", Cezary Chlebowski collection, <a href="https://foto.karta.org.pl/nasze-zbiory/fotografowie/feliks-konderko-ps-jerzy,28937,zdjecie.html">Ośrodek KARTA, OK_1124_0001_006</a>.</figcaption>
+</figure>
+
+It is the same picture, down to the poses and the branches behind them. The caption lists all four men from left to right, and the last one is **Second Lieutenant Marian Świderski, "Dzik"**. *Dzik* means wild boar.
+
+## Is it really him?
+
+A caption can be wrong, or listed in the wrong order. Two details in the picture help.
+
+Kaszyński is second from left in both the museum's caption and KARTA's. And KARTA says the third man is a priest, the unit's chaplain. Look at his neck:
+
+<figure style="max-width: 340px; margin-left: auto; margin-right: auto;">
+  <img src="/images/fourth-man/third-man-collar.jpg" alt="Close-up of the third man, with round glasses and a pale band around his neck">
+  <figcaption>The third man, enlarged from the museum print. The pale band looks like a clerical collar.</figcaption>
+</figure>
+
+With the second and third men in the right place, I trust the order for the fourth.
+
+The two institutions still disagree on the date. The museum says 11 November 1943, KARTA says December. I don't know which is right.
+
+What makes me smile is that "Dzik" was in the AI report all along. He is one of the eight men in the campfire caption, so he was on its list of candidates. It suggested he might be the *third* man in our photograph.
+
+## So who was "Dzik"?
+
+<figure style="max-width: 330px; margin-left: auto; margin-right: auto;">
+  <img src="/images/fourth-man/karta-swiderski-portrait.jpg" alt="Marian Świderski standing in a forest with a submachine gun across his chest">
+  <figcaption>Marian Świderski "Dzik", second half of 1943. Photographer unknown, Cezary Chlebowski collection, Ośrodek KARTA, OK_1124_0001_007.</figcaption>
+</figure>
+
+Marian Świderski was born in 1910 in Bodzentyn, a small town in the Holy Cross Mountains, and trained as a teacher. He joined the underground in October 1939 and left for the forest in late 1942. In 1943 he lived through three German manhunts around the partisans' camp at Wykus. The following year he commanded a company, and received the Virtuti Militari, Poland's highest military decoration, after a two-day battle in October 1944.
+
+After the war, the communist authorities treated Home Army veterans as suspects. Świderski was arrested in 1947 and released after a few months for lack of evidence. The security services kept watching him almost until the end of the regime.
+
+In 1957 he chaired the committee that built a small chapel in the clearing at Wykus. About 320 former partisans came to its unveiling. They became a veterans' association that spent 32 years outside the official state organisation, with no public money and under police surveillance.
+
+According to a [biography published by a local history blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html), he helped put up around a hundred monuments and plaques to the Home Army in the Kielce region. He also wrote a memoir, *Wśród lasów, wertepów*, published in 1983. He died in January 1998.
+
+So the man the museum left unnamed had spent forty years making sure his comrades were remembered.
+
+## If you want to try this yourself
+
+1. **Read the credit line.** The photographer's name is often more useful than the caption.
+2. **Find out where the negatives went.** Search for the photographer's name with "archive" or "collection", in the language of the country.
+3. **Open the photographer's page in the archive and read all of it.** Don't stop at what the search engine shows you.
+4. **Don't filter by date.** Here, the museum and the archive disagree.
+5. **Check the order of the names** against something visible in the picture, like a uniform, a pair of glasses or a collar.
+
+## What next?
+
+I would like to tell the museum, so that the three "soldiers" can have their names on the wall too. And if you knew Marian Świderski, or have other pictures of him, please get in touch.
+
+---
+
+**Sources.** Photographs: [Ośrodek KARTA, Feliks Konderko's page](https://foto.karta.org.pl/nasze-zbiory/fotografowie/feliks-konderko-ps-jerzy,200.html). Biography, all in Polish: [obituary by his veterans' association](http://partyzanci.perfopol.pl/swiderski-marian-ps-dzik/), [history of the association](http://www.wykus.pl/srodowisko/), [former Kielce prison](https://ompio.pl/wiezniowie/swiderski-marian/), [Wokół Wykusu blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html).
