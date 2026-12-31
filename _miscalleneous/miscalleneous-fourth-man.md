@@ -96,14 +96,6 @@ According to a [biography published by a local history blog](http://ponury-nurt.
 
 So the man the museum left unnamed had spent forty years making sure his comrades were remembered.
 
-## If you want to try this yourself
-
-1. **Read the credit line.** The photographer's name is often more useful than the caption.
-2. **Find out where the negatives went.** Search for the photographer's name with "archive" or "collection", in the language of the country.
-3. **Open the photographer's page in the archive and read all of it.** Don't stop at what the search engine shows you.
-4. **Don't filter by date.** Here, the museum and the archive disagree.
-5. **Check the order of the names** against something visible in the picture, like a uniform, a pair of glasses or a collar.
-
 ## So, was he me in a past life?
 
 I wasn't the one who spotted him. My girlfriend was: she saw this man on the wall, and she saw me. Then my relatives saw the picture, and they agreed.
