@@ -96,14 +96,6 @@ According to a [biography published by a local history blog](http://ponury-nurt.
 
 So the man the museum left unnamed had spent forty years making sure his comrades were remembered.
 
-## What this changes for EndlessCycle
-
-When I launched EndlessCycle, I thought its weak point was the face matching, especially on old black and white photos. I am still working on that. But here the matching never had a chance, because the right face was missing.
-
-Being on Wikidata with a free picture is a high bar. It favours footballers, actors and politicians. "Dzik" has a memoir, a bronze statue and a plaque in his home town, and he still doesn't pass. His face was in an archive the whole time, with his name next to it.
-
-So I am improving the app, and this story gave me a test for it: one day, I want to upload my photo and get Marian Świderski back.
-
 ## If you want to try this yourself
 
 1. **Read the credit line.** The photographer's name is often more useful than the caption.
