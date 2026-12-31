@@ -66,20 +66,18 @@ It is the same picture, down to the poses and the branches behind them. The capt
 
 ## Is it really him?
 
-A caption can be wrong, or listed in the wrong order. Two details in the picture help.
-
-Kaszyński is second from left in both the museum's caption and KARTA's. And KARTA says the third man is a priest, the unit's chaplain. Look at his neck:
+I think so, yes. The museum also puts Kaszyński second from left, and according to KARTA the third man is the unit's priest. So I zoomed in on him:
 
 <figure style="max-width: 340px; margin-left: auto; margin-right: auto;">
   <img src="/images/fourth-man/third-man-collar.jpg" alt="Close-up of the third man, with round glasses and a pale band around his neck">
-  <figcaption>The third man, enlarged from the museum print. The pale band looks like a clerical collar.</figcaption>
+  <figcaption>The third man, enlarged from my photo of the museum wall.</figcaption>
 </figure>
 
-With the second and third men in the right place, I trust the order for the fourth.
+Round glasses, and what looks a lot like a priest's collar. Good enough for me!
 
-The two institutions still disagree on the date. The museum says 11 November 1943, KARTA says December. I don't know which is right.
+The date is another story: the museum says 11 November 1943, KARTA says December, and I have no idea who is right.
 
-What makes me smile is that "Dzik" was in the AI report all along. He is one of the eight men in the campfire caption, so he was on its list of candidates. It suggested he might be the *third* man in our photograph.
+And the funny part: "Dzik" was in the AI report from the beginning. It had him on its list of candidates, but as the *third* man in the photo. One place off!
 
 ## So who was my doppelganger?
 
