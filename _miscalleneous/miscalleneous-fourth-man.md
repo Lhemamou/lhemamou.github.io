@@ -1,5 +1,5 @@
 ---
-title: "I Found My Historical Doppelganger in a Museum. He Had No Name."
+title: "I Found My Historical Doppelganger in a Museum"
 collection: miscalleneous
 permalink: /miscalleneous/fourth-man
 date: 2026-12-31
