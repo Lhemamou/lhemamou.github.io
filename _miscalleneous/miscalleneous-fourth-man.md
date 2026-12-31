@@ -7,7 +7,7 @@ header:
   teaser: "fourth-man/karta-four-officers.jpg"
 ---
 
-Two years ago I built [EndlessCycle](/miscalleneous/endlesscycle), a web app that takes your photo and finds your lookalike in history. Then I visited the Warsaw Rising Museum and found mine on a wall: a Polish partisan, standing in the snow in 1943, who looks a lot like me. The caption did not give his name, and my own app could not find him either.
+Two years ago I built [EndlessCycle](/miscalleneous/endlesscycle), a web app that takes your photo and finds your lookalike in history. Then, at the Warsaw Rising Museum, my girlfriend spotted mine on a wall: a Polish partisan, standing in the snow in 1943, who looks a lot like me. The caption did not give his name, and my own app could not find him either.
 
 <figure class="half">
   <img src="/images/fourth-man/leo.jpg" alt="Léo Hemamou smiling, with a city in the background">
@@ -94,7 +94,7 @@ In 1957 he chaired the committee that built a small chapel in the clearing at Wy
 
 According to a [biography published by a local history blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html), he helped put up around a hundred monuments and plaques to the Home Army in the Kielce region. He also wrote a memoir, *Wśród lasów, wertepów*, published in 1983. He died in January 1998.
 
-So the man the museum left unnamed had spent forty years making sure his comrades were remembered. I came for the resemblance, and this is the part that stayed with me.
+So the man the museum left unnamed had spent forty years making sure his comrades were remembered.
 
 ## What this changes for EndlessCycle
 
@@ -112,10 +112,18 @@ So I am improving the app, and this story gave me a test for it: one day, I want
 4. **Don't filter by date.** Here, the museum and the archive disagree.
 5. **Check the order of the names** against something visible in the picture, like a uniform, a pair of glasses or a collar.
 
-## What next?
+## So, was he me in a past life?
 
-I would like to tell the museum, so that the three "soldiers" can have their names on the wall too. If you knew Marian Świderski, or have other pictures of him, please get in touch. And if you want to look for your own double, [EndlessCycle is here](https://endlesscycle.quest). Yours may be in the database.
+I wasn't the one who spotted him. My girlfriend was: she saw this man on the wall, and she saw me. Then my relatives saw the picture, and they agreed.
+
+It is a strange feeling to find your own face on someone from 1943, with snow on his coat. I had built an app with 269,000 faces in it to go looking for exactly this. In the end it happened by pure chance, because someone who knows my face well looked at the right photo.
+
+A resemblance doesn't mean anything, I know. But without it I would have walked past him, and he would have stayed one of the "soldiers". Now I know his name, where he was born and what he lived through. I can't look at that half smile the same way.
+
+The name EndlessCycle comes from the story of a boy who was said to remember his past life as a WWII pilot. So of course I checked the dates. Marian Świderski died in January 1998, and I was already born. So probably not a reincarnation, haha.
 
 ---
+
+If you knew Marian Świderski, or have other pictures of him, please get in touch. And if you want to look for your own double, [EndlessCycle is here](https://endlesscycle.quest).
 
 **Sources.** Photographs: [Ośrodek KARTA, Feliks Konderko's page](https://foto.karta.org.pl/nasze-zbiory/fotografowie/feliks-konderko-ps-jerzy,200.html). Biography, all in Polish: [obituary by his veterans' association](http://partyzanci.perfopol.pl/swiderski-marian-ps-dzik/), [history of the association](http://www.wykus.pl/srodowisko/), [former Kielce prison](https://ompio.pl/wiezniowie/swiderski-marian/), [Wokół Wykusu blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html).
