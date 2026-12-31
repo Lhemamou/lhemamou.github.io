@@ -4,7 +4,10 @@ collection: miscalleneous
 permalink: /miscalleneous/fourth-man
 date: 2026-12-31
 header:
-  teaser: "fourth-man/karta-four-officers.jpg"
+  teaser: "fourth-man/side-by-side.jpg"
+excerpt: >-
+  Two years ago I built [EndlessCycle](/miscalleneous/endlesscycle), a web app that takes your photo and finds your lookalike in history. Then, at the Warsaw Rising Museum, my girlfriend spotted mine on a wall: a Polish partisan, standing in the snow in 1943, who looks a lot like me. The caption did not give his name, and my own app could not find him either.
+  ![Léo and the man on the museum wall, side by side](/images/fourth-man/side-by-side.jpg)
 ---
 
 Two years ago I built [EndlessCycle](/miscalleneous/endlesscycle), a web app that takes your photo and finds your lookalike in history. Then, at the Warsaw Rising Museum, my girlfriend spotted mine on a wall: a Polish partisan, standing in the snow in 1943, who looks a lot like me. The caption did not give his name, and my own app could not find him either.
