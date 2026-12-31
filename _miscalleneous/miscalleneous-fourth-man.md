@@ -108,6 +108,8 @@ The name EndlessCycle comes from the story of a boy who was said to remember his
 
 ---
 
+If you are ever in Warsaw, go to the [Warsaw Rising Museum](https://www.1944.pl/en). It's a very cool museum, and I really recommend it. Look closely at the photos, you never know who you might find.
+
 If you knew Marian Świderski, or have other pictures of him, please get in touch. And if you want to look for your own double, [EndlessCycle is here](https://endlesscycle.quest).
 
 **Sources.** Photographs: [Ośrodek KARTA, Feliks Konderko's page](https://foto.karta.org.pl/nasze-zbiory/fotografowie/feliks-konderko-ps-jerzy,200.html). Biography, all in Polish: [obituary by his veterans' association](http://partyzanci.perfopol.pl/swiderski-marian-ps-dzik/), [history of the association](http://www.wykus.pl/srodowisko/), [former Kielce prison](https://ompio.pl/wiezniowie/swiderski-marian/), [Wokół Wykusu blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html).
