@@ -1,13 +1,21 @@
 ---
-title: "The Fourth Man: Finding a Name for an Unnamed Partisan"
+title: "I Found My Historical Doppelganger in a Museum. He Had No Name."
 collection: miscalleneous
 permalink: /miscalleneous/fourth-man
-date: 2026-12-30
+date: 2026-12-31
 header:
   teaser: "fourth-man/karta-four-officers.jpg"
 ---
 
-In the Warsaw Rising Museum there is a photograph of four Polish partisans standing in falling snow. The caption names one of them. I wanted to know who the man on the far right was. An AI research tool went through 293 sources and told me he could not be identified with certainty. His name was in an online archive that the tool had already visited.
+Two years ago I built [EndlessCycle](/miscalleneous/endlesscycle), a web app that takes your photo and finds your lookalike in history. Then I visited the Warsaw Rising Museum and found mine on a wall: a Polish partisan, standing in the snow in 1943, who looks a lot like me. The caption did not give his name, and my own app could not find him either.
+
+<figure class="half">
+  <img src="/images/fourth-man/leo.jpg" alt="Léo Hemamou smiling, with a city in the background">
+  <img src="/images/fourth-man/fourth-man.jpg" alt="Close-up of a partisan in a peaked cap and a coat with a thick sheepskin collar">
+  <figcaption>Me, and the man on the museum wall.</figcaption>
+</figure>
+
+He is the one on the far right of this group of four:
 
 <figure>
   <img src="/images/fourth-man/museum-wall.jpg" alt="Museum wall with a portrait of Jan Piwnik above a photograph of four partisans in winter coats">
@@ -18,18 +26,17 @@ The panel reads:
 
 > 11 November 1943. Silent Unseen Lieutenant Eugeniusz Kaszyński "Nurt" (second from left) with soldiers of the Home Army's Świętokrzyskie Groups.
 
-The Home Army was the Polish underground resistance. The Silent Unseen were its paratroopers, trained in Britain and dropped into occupied Poland. So Kaszyński gets a name, a rank and a nickname, and the three others are "soldiers".
+The Home Army was the Polish underground resistance. The Silent Unseen were its paratroopers, trained in Britain and dropped into occupied Poland. So Kaszyński gets a name, a rank and a nickname, and my lookalike is one of the "soldiers".
 
-Here is the one I was looking for, with his sheepskin collar and his half smile:
+## First attempt: asking my own app
 
-<figure style="max-width: 340px; margin-left: auto; margin-right: auto;">
-  <img src="/images/fourth-man/fourth-man.jpg" alt="Close-up of a man in a peaked cap and a coat with a thick sheepskin collar">
-  <figcaption>The fourth man, as he appears on the museum wall.</figcaption>
-</figure>
+This is exactly what EndlessCycle is for, so I tried it. It didn't find him.
 
-## First attempt: 293 sources and the wrong man
+The reason is simple: he is not in the database. EndlessCycle compares your face with about 269,000 people who have an entry on Wikidata, the database behind Wikipedia, and a picture on Wikimedia Commons. The man on the wall has neither. However good the face matching is, it can only return someone who is already in there.
 
-I gave my pictures to an AI deep-research tool. Less than ten minutes later I had a long, careful report. It said the man could not be identified with certainty, then offered a best guess: a cadet officer called Stanisław Borkowski, "Tatar".
+## Second attempt: 293 sources and the wrong man
+
+Next I gave my pictures to an AI deep-research tool. Less than ten minutes later I had a long, careful report. It said the man could not be identified with certainty, then offered a best guess: a cadet officer called Stanisław Borkowski, "Tatar".
 
 The guess came from another photograph by the same photographer, showing eight partisans around a campfire. That one has a full caption, and "Tatar" is listed right after Kaszyński.
 
@@ -74,7 +81,7 @@ The two institutions still disagree on the date. The museum says 11 November 194
 
 What makes me smile is that "Dzik" was in the AI report all along. He is one of the eight men in the campfire caption, so he was on its list of candidates. It suggested he might be the *third* man in our photograph.
 
-## So who was "Dzik"?
+## So who was my doppelganger?
 
 <figure style="max-width: 330px; margin-left: auto; margin-right: auto;">
   <img src="/images/fourth-man/karta-swiderski-portrait.jpg" alt="Marian Świderski standing in a forest with a submachine gun across his chest">
@@ -89,7 +96,15 @@ In 1957 he chaired the committee that built a small chapel in the clearing at Wy
 
 According to a [biography published by a local history blog](http://ponury-nurt.blogspot.com/2020/01/mjr-marian-jan-swiderski-dab-rys-dzik.html), he helped put up around a hundred monuments and plaques to the Home Army in the Kielce region. He also wrote a memoir, *Wśród lasów, wertepów*, published in 1983. He died in January 1998.
 
-So the man the museum left unnamed had spent forty years making sure his comrades were remembered.
+So the man the museum left unnamed had spent forty years making sure his comrades were remembered. I came for the resemblance, and this is the part that stayed with me.
+
+## What this changes for EndlessCycle
+
+When I launched EndlessCycle, I thought its weak point was the face matching, especially on old black and white photos. I am still working on that. But here the matching never had a chance, because the right face was missing.
+
+Being on Wikidata with a free picture is a high bar. It favours footballers, actors and politicians. "Dzik" has a memoir, a bronze statue and a plaque in his home town, and he still doesn't pass. His face was in an archive the whole time, with his name next to it.
+
+So I am improving the app, and this story gave me a test for it: one day, I want to upload my photo and get Marian Świderski back.
 
 ## If you want to try this yourself
 
@@ -101,7 +116,7 @@ So the man the museum left unnamed had spent forty years making sure his comrade
 
 ## What next?
 
-I would like to tell the museum, so that the three "soldiers" can have their names on the wall too. And if you knew Marian Świderski, or have other pictures of him, please get in touch.
+I would like to tell the museum, so that the three "soldiers" can have their names on the wall too. If you knew Marian Świderski, or have other pictures of him, please get in touch. And if you want to look for your own double, [EndlessCycle is here](https://endlesscycle.quest). Yours may be in the database.
 
 ---
 
