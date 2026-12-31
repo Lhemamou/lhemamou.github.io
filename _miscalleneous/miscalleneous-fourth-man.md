@@ -108,7 +108,7 @@ So the man the museum left unnamed had spent forty years making sure his comrade
 
 I wasn't the one who spotted him. My girlfriend was: she saw this man on the wall, and she saw me. Then my relatives saw the picture, and they agreed.
 
-It is a strange feeling to find your own face on someone from 1943, with snow on his coat. I had built an app with 269,000 faces in it to go looking for exactly this. In the end it happened by pure chance, because someone who knows my face well looked at the right photo.
+It is a strange feeling to find your own face on someone from 1943, with snow on his coat.
 
 A resemblance doesn't mean anything, I know. But without it I would have walked past him, and he would have stayed one of the "soldiers". Now I know his name, where he was born and what he lived through. I can't look at that half smile the same way.
 
