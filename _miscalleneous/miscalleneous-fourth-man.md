@@ -32,7 +32,7 @@ The Home Army was the Polish underground resistance. The Silent Unseen were its 
 
 This is exactly what EndlessCycle is for, so I tried it. It didn't find him.
 
-The reason is simple: he is not in the database. EndlessCycle compares your face with about 269,000 people who have an entry on Wikidata, the database behind Wikipedia, and a picture on Wikimedia Commons. The man on the wall has neither. However good the face matching is, it can only return someone who is already in there.
+The reason is simple: he is not in the database. EndlessCycle compares your face with about 269,000 people who have an entry on Wikidata, the database behind Wikipedia, and a picture on Wikimedia Commons. The man on the wall has neither. However good the face matching is, it can only return someone who is already in there. And to be honest, I am still improving it, so even if he had been in the database, he might not have popped up, haha.
 
 ## Second attempt: 293 sources and the wrong man
 
